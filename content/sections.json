@@ -193,6 +193,30 @@
         "title": "Benjamin Duffy — Digital Product Manager and E-commerce Specialist",
         "quote": "",
         "attribution": ""
+      },
+      {
+        "type": "video",
+        "video": "/testimonials/christian-joyner-20261102.mp4",
+        "poster": "/testimonials/christian-joyner-20261102-poster.jpg",
+        "title": "Christian Joyner — Personal Trainer and Lifestyle Coach",
+        "quote": "",
+        "attribution": ""
+      },
+      {
+        "type": "video",
+        "video": "/testimonials/matt-20261102.mp4",
+        "poster": "/testimonials/matt-20261102-poster.jpg",
+        "title": "Matt",
+        "quote": "",
+        "attribution": ""
+      },
+      {
+        "type": "video",
+        "video": "/testimonials/mercer-boffey-20261102.mp4",
+        "poster": "/testimonials/mercer-boffey-20261102-poster.jpg",
+        "title": "Mercer Boffey — actor producer father farmer",
+        "quote": "",
+        "attribution": ""
       }
     ]
   },
